@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة متابعة التوظيف</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#13233a;--muted:#607087;--line:#e5eaf1;--blue:#2477e8;--green:#22a96a;--orange:#f39a16;--purple:#7551c7;--nav:#12243a}*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.side{background:var(--nav);color:#fff;padding:24px 18px;display:flex;flex-direction:column;gap:18px}.profile{text-align:center;padding-bottom:18px;border-bottom:1px solid #30435b}.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #dce8f7}.name{font-size:17px;font-weight:800;margin-top:10px}.role{color:#62a9ff;margin-top:5px}.place{color:#c6d1df;margin-top:12px;font-size:13px}.nav a{display:block;color:#d8e0ea;text-decoration:none;padding:12px 14px;border-radius:10px;margin:6px 0}.nav a.active,.nav a:hover{background:#1d70da;color:white}.goal{margin-top:auto;border:1px solid #35516f;border-radius:12px;padding:16px;color:#dfe8f2;font-size:13px}.main{padding:22px}.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.title{font-size:30px;font-weight:900;margin:0 0 6px}.subtitle{color:var(--muted)}.meta{font-size:13px;color:#495a70;background:#fff;padding:12px 16px;border:1px solid var(--line);border-radius:12px}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 20px rgba(18,35,58,.05)}.label{font-weight:700;line-height:1.55}.num{font-size:42px;font-weight:900;margin:8px 0}.trend{font-size:12px;color:var(--muted)}.blue{color:var(--blue)}.green{color:var(--green)}.orange{color:var(--orange)}.purple{color:var(--purple)}.grid{display:grid;grid-template-columns:1.35fr 1fr .7fr;gap:14px;margin-top:14px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;min-height:310px}.panel h3{margin:0 0 14px}.donutWrap{height:240px}.rate{display:flex;align-items:center;justify-content:center;height:180px}.circle{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--green) 15.7deg,#e9edf2 0);display:grid;place-items:center}.circle:after{content:'4.3%';width:104px;height:104px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:27px;color:#31a957;font-weight:900}.success{padding:10px;background:#e9f8ec;border:1px solid #c5e8ca;border-radius:8px;color:#267a35;text-align:center}.tablePanel{margin-top:14px}.table{width:100%;border-collapse:collapse;font-size:14px}.table th,.table td{padding:13px 9px;border-bottom:1px solid var(--line);text-align:right}.badge{padding:7px 10px;border-radius:8px;font-weight:800;font-size:12px;display:inline-block}.review{background:#e5f0ff;color:#1e68bb}.replied{background:#fff0da;color:#a96400}.interview{background:#e9f8ec;color:#24823a}.lower{display:grid;grid-template-columns:1fr 220px;gap:14px;margin-top:14px}.quick{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.qrow{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.btn{display:inline-block;margin-top:12px;border:1px solid #4b8bd4;border-radius:8px;padding:10px 18px;color:#2368af;text-decoration:none;background:#fff}.footnote{font-size:12px;color:#718097;margin-top:10px}@media(max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.lower{grid-template-columns:1fr}.app{grid-template-columns:1fr}.side{position:static}.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.goal{display:none}}@media(max-width:640px){.cards{grid-template-columns:1fr}.main{padding:14px}.nav{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}.head{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+<div class="profile"><img class="avatar" src="https://media.licdn.com/dms/image/v2/D5603AQH6d3-pjNYNgA/profile-displayphoto-shrink_400_400/B56Z_swi7NH4AU-/0/1786383577007?e=1787788800&v=beta&t=0VAX8lY4pf3asUg894OUFLPhDFbxFvsS3NKw4R1V5C0"><div class="name">Mosab Mohamed Osman</div><div class="role">Technical Support Engineer</div><div class="place">📍 Riyadh, Saudi Arabia</div></div>
+<nav class="nav"><a class="active" href="#">⌂ &nbsp; الملخص العام</a><a href="#applications">🧳 &nbsp; الطلبات</a><a href="#companies">🏢 &nbsp; الشركات</a><a href="#mail">✉ &nbsp; البريد والردود</a><a href="#stats">▥ &nbsp; الإحصائيات</a><a href="#reports">▤ &nbsp; التقارير</a><a href="#settings">⚙ &nbsp; الإعدادات</a></nav>
+<div class="goal"><strong>الهدف</strong><p>الحصول على فرصة عمل مناسبة في مجال IT Support</p></div>
+</aside>
+<main class="main">
+<div class="head"><div><h1 class="title">لوحة متابعة التوظيف</h1><div class="subtitle">نظرة عامة على طلبات التوظيف</div></div><div class="meta">📅 آخر تحديث: <strong id="date"></strong><br>⏰ الوقت: 08:00 صباحاً (بتوقيت الرياض)</div></div>
+<section class="cards">
+<div class="card"><div class="label">🧳 إجمالي الوظائف<br>التي تم التقديم عليها</div><div class="num blue" id="jobs">23</div><div class="trend">هذا الأسبوع +5</div></div>
+<div class="card"><div class="label">🏢 إجمالي الشركات<br>المتواصل معها</div><div class="num green" id="companiesCount">17</div><div class="trend">هذا الأسبوع +4</div></div>
+<div class="card"><div class="label">✉️ إجمالي الإيميلات<br>المرسلة</div><div class="num purple" id="emails">28</div><div class="trend">هذا الأسبوع +6</div></div>
+<div class="card"><div class="label">💬 عدد الردود<br>المستلمة</div><div class="num orange" id="replies">6</div><div class="trend">هذا الأسبوع +2</div></div>
+<div class="card"><div class="label">✅ عدد القبولات<br>(العروض)</div><div class="num green" id="offers">1</div><div class="trend">هذا الأسبوع +0</div></div>
+</section>
+<section class="grid">
+<div class="panel"><h3>التقدم الأسبوعي</h3><canvas id="progress"></canvas></div>
+<div class="panel"><h3>حالة الطلبات</h3><div class="donutWrap"><canvas id="statusChart"></canvas></div></div>
+<div class="panel"><h3>نسبة النجاح</h3><div class="rate"><div class="circle"></div></div><div class="success">📈 استمر، أنت على الطريق الصحيح!</div></div>
+</section>
+<section class="panel tablePanel" id="applications"><h3>آخر الطلبات المرسلة</h3><table class="table"><thead><tr><th>الشركة</th><th>الوظيفة</th><th>تاريخ التقديم</th><th>طريقة التقديم</th><th>الحالة</th></tr></thead><tbody>
+<tr><td>Labouchie Group</td><td>IT Support Specialist</td><td>31 مايو 2025</td><td>✉ إيميل</td><td><span class="badge review">تحت المراجعة</span></td></tr>
+<tr><td>ANMAT</td><td>Technical Support Engineer</td><td>31 مايو 2025</td><td>✉ إيميل</td><td><span class="badge review">تحت المراجعة</span></td></tr>
+<tr><td>Fircroft</td><td>L1 Deskside / IT Support</td><td>31 مايو 2025</td><td>✉ إيميل</td><td><span class="badge review">تحت المراجعة</span></td></tr>
+<tr><td>Almarai</td><td>IT Support Technician</td><td>30 مايو 2025</td><td>🌐 موقع الشركة</td><td><span class="badge replied">تم الرد</span></td></tr>
+<tr><td>Solutions by STC</td><td>Technical Support Engineer</td><td>29 مايو 2025</td><td>🌐 موقع الشركة</td><td><span class="badge interview">مقابلة مجدولة</span></td></tr>
+</tbody></table><a class="btn" href="#applications">عرض جميع الطلبات ⟵</a><div class="footnote">هذه واجهة تجريبية مبدئية وتستخدم الأرقام الظاهرة في التصميم المرجعي.</div></section>
+<section class="lower">
+<div class="quick"><h3>ملخص سريع</h3><div class="qrow"><span>معدل الرد</span><strong>26.1%</strong></div><div class="qrow"><span>متوسط وقت الرد</span><strong>3.5 أيام</strong></div><div class="qrow"><span>الطلبات هذا الشهر</span><strong>23</strong></div><div class="qrow"><span>الشركات هذا الشهر</span><strong>17</strong></div></div>
+<div class="quick"><h3>أكثر المصادر فعالية</h3><div class="qrow"><span>إيميلات مباشرة</span><strong class="green">60.9%</strong></div><div class="qrow"><span>مواقع الشركات</span><strong class="green">30.4%</strong></div><div class="qrow"><span>لينكدإن</span><strong class="green">8.7%</strong></div></div>
+</section>
+</main></div>
+<script>
+const now=new Date();document.getElementById('date').textContent=now.toLocaleDateString('ar-SA',{year:'numeric',month:'long',day:'numeric'});
+new Chart(document.getElementById('progress'),{type:'line',data:{labels:['26 مايو','27 مايو','28 مايو','30 مايو','31 مايو','31 مايو'],datasets:[{label:'الطلبات',data:[12,15,16.5,19,20.5,23],borderColor:'#2477e8',tension:.35},{label:'الردود',data:[1.5,3,4,5,5,6],borderColor:'#f39a16',tension:.35},{label:'القبولات',data:[0,0,0,0,0,.8],borderColor:'#22a96a',tension:.35}]},options:{responsive:true,plugins:{legend:{position:'top'}},scales:{y:{beginAtZero:true,max:25}}}});
+new Chart(document.getElementById('statusChart'),{type:'doughnut',data:{labels:['تحت المراجعة','تم الرد','مجدولة مقابلة','قبول','مرفوض'],datasets:[{data:[15,6,2,1,0],backgroundColor:['#2477e8','#f39a16','#22a96a','#7551c7','#aab4c0']}]},options:{plugins:{legend:{position:'right'}},cutout:'58%'}});
+</script>
+</body></html>
